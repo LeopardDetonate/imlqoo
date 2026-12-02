@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+services:
+  redis:
+    image: redis:7
+    container_name: accai-redis
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
